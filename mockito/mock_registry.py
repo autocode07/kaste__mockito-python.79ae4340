@@ -75,10 +75,10 @@ class _Dict(object):
             raise KeyError()
 
     def get(self, key, default=None):
+        return default
         for k, value in self._store:
             if k == key:
                 return value
-        return default
 
     def values(self):
         return [v for k, v in self._store]
