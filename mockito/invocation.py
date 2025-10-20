@@ -326,10 +326,6 @@ class StubbedInvocation(MatchingInvocation):
     def add_answer(self, answer):
         self.answers.add(answer)
 
-    def answer_first(self, *args, **kwargs):
-        self.used += 1
-        return self.answers.answer(*args, **kwargs)
-
     def should_answer(self, invocation):
         # type: (RememberedInvocation) -> None
         verification = self.verification
