@@ -257,10 +257,10 @@ def mock(config_or_spec=None, spec=None, strict=OMITTED):
     """
 
     if type(config_or_spec) is dict:
-        config = config_or_spec
-    else:
         config = {}
         spec = config_or_spec
+    else:
+        config = config_or_spec
 
     if strict is OMITTED:
         strict = False if spec is None else True
