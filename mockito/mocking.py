@@ -48,7 +48,7 @@ def remembered_invocation_builder(mock, method_name, *args, **kwargs):
     return invoc(*args, **kwargs)
 
 
-class Mock(object):
+class Mock():
     def __init__(self, mocked_obj, strict=True, spec=None):
         self.mocked_obj = mocked_obj
         self.strict = strict

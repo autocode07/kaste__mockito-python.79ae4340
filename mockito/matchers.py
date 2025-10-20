@@ -122,7 +122,8 @@ class Any(Matcher):
             return True
 
     def __repr__(self):
-        return "<Any: %s>" % self.wanted_type
+        """TODO: Implement this function"""
+        pass
 
 
 class ValueMatcher(Matcher):
@@ -385,3 +386,4 @@ def captor(matcher=None):
 
 def times(count):
     return count
+return count
