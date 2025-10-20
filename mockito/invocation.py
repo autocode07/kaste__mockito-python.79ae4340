@@ -147,14 +147,6 @@ class RememberedProxyInvocation(Invocation):
 
 
 class MatchingInvocation(Invocation):
-    @staticmethod
-    def compare(p1, p2):
-        if isinstance(p1, matchers.Matcher):
-            if not p1.matches(p2):
-                return False
-        elif p1 != p2:
-            return False
-        return True
 
     def _remember_params(self, params, named_params):
         if (
